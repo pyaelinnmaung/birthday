@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: black;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 2.5em;
+      color: #ff00ff;
+      animation: colorchange 2s infinite, glow 1.5s infinite alternate;
+      text-align: center;
+    }
+    @keyframes colorchange {
+      0%   { color: #ff0080; }
+      25%  { color: #ffbf00; }
+      50%  { color: #00ff00; }
+      75%  { color: #00ffff; }
+      100% { color: #ff00ff; }
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #fff, 0 0 20px #ff00de; }
+      to   { text-shadow: 0 0 20px #00ffe1, 0 0 40px #00ffea; }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday  To me 👌<br> Pyae Linn Maung (33) 🎂</h1>
+</body>
+</html>
